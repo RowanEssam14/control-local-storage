@@ -1,0 +1,62 @@
+:root {
+  /*variables*/
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  outline:none;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  font-size: 20px;
+}
+
+.container {
+  margin: 120px auto;
+  width: 600px;
+
+  padding: 20px;
+  background-color: #eee;
+}
+
+.input {
+  height: 48px;
+  border-radius: 8px;
+  border: 1px solid #e8e8e8;
+  width: 100%;
+  padding: 0 16px;
+  margin-bottom: 16px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: space-between;
+}
+
+.buttons .button {
+  color: white;
+  background-color: rgb(8, 125, 129);
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  margin-bottom: 24px;
+  cursor: pointer;
+}
+
+.results {
+  padding: 20px;
+  background-color: #fcfcfc;
+ text-align: center;
+  min-height: 50px;
+  border-radius: 8px;
+  border: 1px dashed #b4b4b4;
+}
+
+.results span span{
+    font-weight: bold;
+    color: rgb(8, 125, 129);
+}
+.results span.key{
+    display: block;
+}

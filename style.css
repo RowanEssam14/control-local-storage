@@ -5,7 +5,7 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-  outline:none;
+  outline: none;
 }
 body {
   font-family: "Poppins", sans-serif;
@@ -47,16 +47,31 @@ body {
 .results {
   padding: 20px;
   background-color: #fcfcfc;
- text-align: center;
+  text-align: center;
   min-height: 50px;
   border-radius: 8px;
   border: 1px dashed #b4b4b4;
 }
 
-.results span span{
-    font-weight: bold;
-    color: rgb(8, 125, 129);
+.results span span {
+  font-weight: bold;
+  color: rgb(8, 125, 129);
 }
-.results span.key{
-    display: block;
+.results span.key {
+  display: block;
+}
+
+@media (max-width: 320px) {
+  .container {
+    max-width: 280px;
+  }
+  .buttons {
+    margin:  16px;
+    flex-direction: column;
+    align-items: center;
+  }
+  .buttons .button {
+    margin-bottom: 8px;
+    width:240px
+  }
 }
